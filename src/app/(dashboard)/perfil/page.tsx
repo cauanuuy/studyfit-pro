@@ -110,9 +110,9 @@ export default function PerfilPage() {
 
               <div className="flex justify-center gap-2 mb-4 flex-wrap">
                 <Badge variant="default">{nivelLabel(nivel)}</Badge>
-                {(usuario as any).objetivos?.slice(0, 2).map((o: string) => (
-                  <Badge key={o} variant="secondary">{objetivoLabel(o as any)}</Badge>
-                )) ?? (usuario.objetivo ? <Badge variant="secondary">{objetivoLabel(usuario.objetivo as any)}</Badge> : null)}
+                {usuario.objetivos?.slice(0, 2).map((o) => (
+                  <Badge key={o} variant="secondary">{objetivoLabel(o)}</Badge>
+                ))}
               </div>
 
               {/* XP */}
